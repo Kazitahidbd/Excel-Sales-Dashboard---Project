@@ -3,4 +3,4 @@ Interactive Excel Executive Dashboard showcasing revenue, profit, profit margin,
 
 ## Dashboard Previw
 ![Excel Sales Dashboard]
-(SalesDashboard.png)
+SalesDashboard.png
